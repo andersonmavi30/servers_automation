@@ -129,21 +129,6 @@ New labs, scripts, playbooks, roles and integrations will be added progressively
 
 This project is licensed under the [MIT License](LICENSE).
 
-## 👨‍💻 Author
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Network Automation | NetDevOps | Linux | Infrastructure Automation | Cybersecurity
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
-> Part of my Infrastructure Automation, Network Automation and NetDevOps portfolio.
-
-
----
-
 ## 🧭 Current repository scope
 
 Linux server administration automation across RHEL, Rocky Linux, AlmaLinux and Ubuntu Server, with repeatable infrastructure workflows.
