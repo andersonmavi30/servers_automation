@@ -140,3 +140,17 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Parte de mi portafolio de Infrastructure Automation, Network Automation y NetDevOps.
+
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Automatización de administración de servidores Linux sobre RHEL, Rocky Linux, AlmaLinux y Ubuntu Server, con flujos repetibles de infraestructura.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
